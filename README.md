@@ -2,6 +2,6 @@
 
 ### Olá, meu nome é Lucas Guimarães!
 
-<img src="https://img.shields.io/static/v1?label=Overview&message=SEUNOME&color=f8efd4&style=for-the-badge&logo=GitHub" alt="Static GitHub">
+<img src="https://img.shields.io/static/v1?label=Overview&message=LUQUETADEV&color=f8efd4&style=for-the-badge&logo=GitHub" alt="Static GitHub">
 
 <p>Trabalhando de Freelancer <br/> Eu sou desenvolvedor Java e JavaScript</p>
